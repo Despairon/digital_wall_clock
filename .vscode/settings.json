@@ -1,0 +1,17 @@
+{
+    "files.associations": {
+        "mbi5026_digital_display.h": "c",
+        "sipo_shift_register.h": "c",
+        "digital_display.h": "c",
+        "stdint.h": "c",
+        "configuration.h": "c",
+        "platform_definitions.h": "c",
+        "digital_clock_core.h": "c",
+        "digital_clock_cmd_receiver.h": "c",
+        "debug_interface.h": "c",
+        "rtc.h": "c",
+        "fsm_common.h": "c",
+        "platform_utility.h": "c",
+        "interrupts.h": "c"
+    }
+}

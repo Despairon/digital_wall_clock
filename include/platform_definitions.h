@@ -1,0 +1,30 @@
+#ifndef PLATFORM_DEFINITIONS_H
+#define PLATFORM_DEFINITIONS_H
+
+#include "configuration.h"
+
+#if CONFIG_PLATFORM_TYPE == CONFIG_PLATFORM_AVR
+    #include <Arduino.h>
+
+    #if CONFIG_DIGITAL_DISPLAY_TYPE == CONFIG_DIGITAL_DISPLAY_MBI5026
+
+        #define MBI5026_DATA_PIN PIN_PB2
+        #define MBI5026_CLOCK_PIN PIN_PB1
+        #define MBI5026_LATCH_PIN PIN_PB0
+
+    #endif
+
+    #if CONFIG_RTC_TYPE == CONFIG_RTC_DS3231
+
+        #define DS3231_INTERRUPT_PIN PIN_PD2
+
+    #endif
+
+    #if CONFIG_CMD_RECEIVER_IO_TYPE == CONFIG_IR_REMOTE_CMD_RECEIVER_IO
+
+        #define IR_RECEIVE_PIN PIN_PD3
+
+    #endif
+#endif
+
+#endif
